@@ -1,0 +1,19 @@
+[project]
+name = "flfn"
+version = "0.1.0"
+description = "First Letters field notes: sheet tracking, rendering, ink reading and controls for the Vesuvius Challenge open data"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["numpy", "scipy", "zarr", "tifffile", "numcodecs", "pillow"]
+
+[project.optional-dependencies]
+eval = ["scikit-image"]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["flfn*"]
